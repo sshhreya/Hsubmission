@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+pydantic-settings
+alembic
+psycopg[binary]
+pytest
+httpx
+respx
+cryptography

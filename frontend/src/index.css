@@ -1,0 +1,10 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root { color-scheme: light; }
+body { font-family: "DM Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: "Bricolage Grotesque", "DM Sans", system-ui, sans-serif; letter-spacing: -0.01em; }
+:focus-visible { outline: 2px solid #ff6f61; outline-offset: 2px; }
+@layer components {
+  .input { @apply w-full rounded-2xl border border-ink/10 bg-white px-3.5 py-2 text-sm placeholder:text-slate-400 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-100; }
+  .th { @apply px-4 py-3 text-left text-xs font-bold text-ink-soft; }
+  .td { @apply px-4 py-3 text-sm; }
+}

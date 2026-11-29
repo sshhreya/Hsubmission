@@ -1,0 +1,7 @@
+.venv/
+.env
+.pulse_secret
+__pycache__/
+node_modules/
+*.db
+dist/
