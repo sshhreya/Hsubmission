@@ -158,7 +158,7 @@ erDiagram
     CUSTOMERS ||--o{ CUSTOMER_TAGS : assigned
     TAGS ||--o{ CUSTOMER_TAGS : links
     WORKFLOWS ||--o{ WORKFLOW_RUNS : generates
-
+```
 ## Installation and setup
 
 ### Prerequisites
