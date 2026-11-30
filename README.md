@@ -158,25 +158,6 @@ erDiagram
     CUSTOMERS ||--o{ CUSTOMER_TAGS : assigned
     TAGS ||--o{ CUSTOMER_TAGS : links
     WORKFLOWS ||--o{ WORKFLOW_RUNS : generates
-```
-
-## Screenshots
-
-Add real application screenshots to `docs/images/` and use the suggested filenames below.
-
-| Screen | Image path |
-|---|---|
-| Dashboard | `docs/images/dashboard.png` |
-| Customer management | `docs/images/customers.png` |
-| Customer details | `docs/images/customer-details.png` |
-| Order management | `docs/images/orders.png` |
-| Workflow builder | `docs/images/workflow-builder.png` |
-
-Example once a screenshot has been added:
-
-```markdown
-![Pulse CRM dashboard](docs/images/dashboard.png)
-```
 
 ## Installation and setup
 
@@ -270,52 +251,6 @@ The backend configuration is provided in `backend/.env.example`. Copy it to `bac
 
 Never commit `.env`, `.pulse_secret`, or real API credentials. Keep the encryption key stable; losing it can prevent previously saved credentials from being decrypted.
 
-## Testing
-
-Backend tests use an in-memory SQLite database and mocked external API responses. They do not verify connectivity to a live WooCommerce store or AI provider.
-
-Run backend tests from `backend/`:
-
-```bash
-python -m pytest -q
-```
-
-Run frontend tests and build from `frontend/`:
-
-```bash
-npm test
-npm run build
-```
-
-The Playwright end-to-end journey is located at `frontend/e2e/journey.spec.ts`. It requires the application to be running, demo data, and an installed Playwright browser.
-
-**Previously recorded test results during documentation preparation:**
-
-- Frontend tests: 10 passed.
-- Frontend type-check and production build: passed, with a Vite bundle-size warning.
-- Backend tests: 34 passed and 3 failed in the local environment; the failures involved WooCommerce environment fallback configuration.
-- Playwright end-to-end journey: not run.
-
-Re-run the tests in your current environment before treating these results as current.
-
-## Limitations and future improvements
-
-### Current limitations
-
-- Authentication, authorization, user roles, and tenant isolation are not implemented.
-- Communication records are drafts; email delivery is not implemented.
-- Inactive-customer workflow evaluation is manually triggered.
-- Live WooCommerce and AI-provider connectivity have not been verified.
-- A webhook callback needs a publicly reachable URL for a real WooCommerce store.
-- The current Vite proxy targets backend port `8001`; the Docker Compose backend uses port `8000`, so the ports need to be aligned when using that setup.
-
-### Future improvements
-
-- Verify synchronization against a dedicated WooCommerce test store.
-- Add authentication, roles, and tenant-aware access.
-- Add scheduled inactive-customer workflow evaluation.
-- Integrate an email provider with appropriate approval controls.
-- Add continuous integration and production deployment configuration.
 
 ## Project structure
 
