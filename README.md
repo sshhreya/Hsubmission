@@ -10,7 +10,7 @@ Pulse CRM is a customer relationship management application designed to bring Wo
 
 The project includes a React frontend, a FastAPI backend, WooCommerce integration code, workflow automation, and an AI assistant. **The repository contains integration code, but a successful connection to a live WooCommerce store has not been verified.**
 
-> **Development/demo software:** Authentication and authorization are not implemented. Do not expose this application or API to the public internet.
+
 
 ---
 
